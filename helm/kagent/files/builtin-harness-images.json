@@ -1,0 +1,6 @@
+{
+  "release": "1.1.1",
+  "kagent": "ghcr.io/kagent-dev/kagent/golang-adk@sha256:6dbe1c41417233d03f1b69d8ce6dd386c7aeeef0b10a0ff657e9b37fe20c2c28",
+  "claude": "ghcr.io/kagent-dev/kagent/claude-harness@sha256:3a0ef45ebf6bff25b39f5463f106197b6ce9fac19a9371450b7c19b02d76ec9c",
+  "codex": "ghcr.io/kagent-dev/kagent/codex-harness@sha256:c7a7804c546b7a74821f1ada7aeb1e421bc0dcfb67bd57427f40009626e906a9"
+}
